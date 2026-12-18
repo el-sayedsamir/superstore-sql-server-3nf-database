@@ -1,9 +1,12 @@
 # Superstore Relational Database Migration & Analytics (SQL Server)
 
-[https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white]
-[https://img.shields.io/badge/T--SQL-DDL%20%7C%20ETL%20%7C%20Views%20%7C%20SPs-0078D4?style=flat-square]
-[https://img.shields.io/badge/Schema-3NF%20(10%20Tables]-2EA043?style=flat-square)
-[https://img.shields.io/badge/License-MIT-blue?style=flat-square]
+<p>
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/T--SQL-DDL%20%7C%20ETL%20%7C%20Views%20%7C%20SPs-0078D4?style=flat-square" alt="T-SQL" />
+  <img src="https://img.shields.io/badge/Schema-3NF%20%2810%20Tables%29-2EA043?style=flat-square" alt="3NF Schema" />
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT License" />
+</p>
+
 An end-to-end relational database project migrating a flat 21-column retail sales CSV (`superstore_raw_data.csv`, 3,000 rows) into a normalized **3NF SQL Server database** (`SuperstoreDB`). Built with strict data integrity constraints, transactional ETL loading, zero-loss reconciliation checks, covering indexes, reporting views, and parameterized stored procedures.
 
 ## Business Problem
@@ -28,7 +31,9 @@ The business managed all orders, customers, products, shipping tiers, and region
 
 ## Live ERD (SQL Server Management Studio)
 
-[Screenshot%202026-12-18%20155915.png]
+<p>
+  <img src="Screenshot%202026-12-18%20155915.png" alt="Superstore 3NF ERD" width="100%" />
+</p>
 
 ## Database Architecture (3NF)
 

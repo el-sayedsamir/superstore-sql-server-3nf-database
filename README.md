@@ -135,7 +135,7 @@ EXEC dbo.sp_GetSalesReportByDateRange
 
 ## Author
 
-**El Sayed Samir Farag** — Data Engineering & Analytics  
+**El Sayed Samir Farag** — Data Engineer & Machine Learning  
 GitHub: [@el-sayedsamir](https://github.com/el-sayedsamir)
 
 ## License

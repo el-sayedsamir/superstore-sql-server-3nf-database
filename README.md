@@ -32,7 +32,7 @@ The business managed all orders, customers, products, shipping tiers, and region
 ## Live ERD (SQL Server Management Studio)
 
 <p>
-  <img src="Screenshot%202026-12-18%20155915.png" alt="Superstore 3NF ERD" width="100%" />
+  <img src="Diagram.png" alt="Superstore 3NF ERD" width="100%" />
 </p>
 
 ## Database Architecture (3NF)
@@ -83,6 +83,10 @@ Run at the end of `02_etl_load.sql` to verify zero data loss or duplication:
 | :--- | :---: | :---: | :---: | :---: |
 | **Before (`dbo.stg_Superstore`)** | 3,000 | 1,427 | 1,828,592.91 | 278,362.20 |
 | **After (Normalized 3NF)** | 3,000 | 1,427 | 1,828,592.91 | 278,362.20 |
+
+<p>
+  <img src="Reconciliation.png" alt="Data Reconciliation Results in SSMS" width="600" />
+</p>
 
 ## Performance Indexes
 

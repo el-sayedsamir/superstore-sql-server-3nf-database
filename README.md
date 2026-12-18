@@ -4,7 +4,6 @@
 [https://img.shields.io/badge/T--SQL-DDL%20%7C%20ETL%20%7C%20Views%20%7C%20SPs-0078D4?style=flat-square]
 [https://img.shields.io/badge/Schema-3NF%20(10%20Tables]-2EA043?style=flat-square)
 [https://img.shields.io/badge/License-MIT-blue?style=flat-square]
-
 An end-to-end relational database project migrating a flat 21-column retail sales CSV (`superstore_raw_data.csv`, 3,000 rows) into a normalized **3NF SQL Server database** (`SuperstoreDB`). Built with strict data integrity constraints, transactional ETL loading, zero-loss reconciliation checks, covering indexes, reporting views, and parameterized stored procedures.
 
 ## Business Problem
